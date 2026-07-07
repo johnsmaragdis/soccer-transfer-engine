@@ -1,0 +1,20 @@
+# Core
+pandas
+numpy
+
+# Modelling
+scikit-learn
+lightgbm
+
+# Matching / utilities
+rapidfuzz
+tqdm
+
+# GUI
+streamlit
+
+# Data collection (only needed to (re)build the dataset — see DATA.md)
+soccerdata
+ScraperFC
+statsbombpy
+requests

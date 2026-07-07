@@ -1,0 +1,27 @@
+{
+  "adopted": true,
+  "hand_auc": 0.658,
+  "learned_auc": 0.6635,
+  "margin": 0.005,
+  "learned_dir": {
+    "quality": 0.3956,
+    "proven": 0.3383,
+    "resale": 0.2662
+  },
+  "prior_dir": {
+    "quality": 0.3824,
+    "proven": 0.3529,
+    "resale": 0.2647
+  },
+  "n_train": 32407,
+  "n_test": 1831,
+  "weights": {
+    "style": 0.1,
+    "need": 0.16,
+    "hg": 0.06,
+    "quality": 0.269,
+    "proven": 0.23,
+    "resale": 0.181
+  },
+  "_mtime": 1780608685.6944246
+}

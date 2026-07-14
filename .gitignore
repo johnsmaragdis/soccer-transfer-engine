@@ -16,6 +16,7 @@ ENV/
 # Raw Transfermarkt dumps and every derived CSV/artifact.
 *.csv
 transfermarkt_data/
+transfermarkt_data_backup/
 downloaded_files/
 outputs/
 
